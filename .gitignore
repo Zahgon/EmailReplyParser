@@ -7,3 +7,8 @@ target/
 .settings
 .idea
 .venv
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/
